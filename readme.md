@@ -14,10 +14,10 @@ I built this project **"API-First."** I spent my time in **Postman** rather than
 ## 📡 API Endpoints
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
-| **GET** | `/api/products` | Fetch all products |
-| **POST** | `/api/products` | Create a new product (Validated) |
-| **PUT** | `/api/products/:id` | Update product details |
-| **DELETE** | `/api/products/:id` | Delete a product |
+| **GET** | `/inventory -api/products` | Fetch all products |
+| **POST** | `/inventory -api/products` | Create a new product (Validated) |
+| **PUT** | `/inventory -api/products/:id` | Update product details |
+| **DELETE** | `/inventory -api/products/:id` | Delete a product |
 
 ## 🛠️ Tech Stack
 - **Backend:** Node.js, Express.js
